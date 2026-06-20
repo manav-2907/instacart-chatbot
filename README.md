@@ -62,8 +62,8 @@ A lightweight **router** decides whether a question should be answered with SQL 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/USERNAME/REPONAME.git
-cd REPONAME
+git clone https://github.com/manav-2907/instacart-chatbot.git
+cd instacart-chatbot
 pip install -r requirements.txt
 ```
 
