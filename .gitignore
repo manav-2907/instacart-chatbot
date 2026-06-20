@@ -16,3 +16,21 @@ query_cache.json
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+
+# Old iterations / experiments (kept locally, not pushed)
+app.py
+app_2.py
+app_11.py
+main.py
+main_2.py
+main_3.py
+main_10.py
+MN.ipynb
+main_1.ipynb
+testing.ipynb
+test_agent.py
+chatbot_gemini/
+
+# Exported result CSVs
+Most_ordered_product_in_bakery_department_on_sunday.csv
+Top_10_most_ordered_products_in_alcohol_department.csv

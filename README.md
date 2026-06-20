@@ -21,7 +21,6 @@ A lightweight **router** decides whether a question should be answered with SQL 
 - 📁 **CSV export** of any result set
 - ⚡ **Answer caching** so verified questions skip the LLM and run instantly
 - 🖥️ **Streamlit web UI** plus a terminal (CLI) mode
-- 🤖 **Multiple LLM backends** — OpenAI, Gemini, and Groq variants included
 
 ---
 
@@ -30,7 +29,7 @@ A lightweight **router** decides whether a question should be answered with SQL 
 | Area | Tools |
 |------|-------|
 | Language | Python |
-| LLMs | OpenAI (GPT-4 / GPT-4o-mini), Google Gemini, Groq |
+| LLMs | OpenAI (GPT-4 / GPT-4o-mini) |
 | Framework | LangChain |
 | Vector store | FAISS + OpenAI embeddings (`text-embedding-3-small`) |
 | Database | SQLite |
@@ -43,13 +42,12 @@ A lightweight **router** decides whether a question should be answered with SQL 
 
 ```
 .
-├── app.py              # Streamlit web UI (OpenAI)
-├── main.py             # Core: SQL generation, execution, answers, caching, CLI
+├── app_12.py           # Streamlit web UI
+├── main_11.py          # Core: SQL generation, execution, answers, caching, CLI
 ├── router.py           # Routes a question to "sql" or "rag"
 ├── setup_db.py         # Loads Instacart CSVs into instacart.db (SQLite)
 ├── creating_index.py   # Creates SQL indexes for faster queries
 ├── setup_rag.py        # Builds the FAISS vector store from product names
-├── chatbot_gemini/     # Gemini-based variant
 └── requirements.txt    # Python dependencies
 ```
 
@@ -77,8 +75,6 @@ Create a `.env` file in the project root:
 
 ```env
 OPENAI_APIKEY=your_openai_key
-GEMINI_API_KEY=your_gemini_key
-GROQ_APIKEY=your_groq_key
 ```
 
 > ⚠️ `.env` is git-ignored — never commit your API keys.
@@ -95,12 +91,12 @@ python setup_rag.py       # Build the FAISS vector store (uses OpenAI embeddings
 
 **Web UI:**
 ```bash
-streamlit run app.py
+streamlit run app_12.py
 ```
 
 **Terminal mode:**
 ```bash
-python main.py
+python main_11.py
 ```
 
 ---

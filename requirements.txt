@@ -6,7 +6,5 @@ streamlit
 langchain
 langchain-openai
 langchain-community
-langchain-google-genai
-langchain-groq
 faiss-cpu
 tiktoken
